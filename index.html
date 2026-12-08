@@ -2,6 +2,11 @@
 <html>
 <body>
 <h1>テスト</h1>
-<p>はじめてのページです</p>
+<p>はじめてのページです</p><script>
+let n = 0;
+function add(){ n++; document.getElementById("c").textContent = n; }
+</script>
+<button onclick="add()">押す</button>
+<p>押した回数：<span id="c">0</span></p>
 </body>
 </html>
